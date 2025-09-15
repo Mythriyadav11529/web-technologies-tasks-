@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Basic Shapes on Canvas</title>
+</head>
+<body>
+  <h2>Basic 2D Shapes</h2>
+  <canvas id="myCanvas" width="500" height="400" style="border:1px solid black;"></canvas>
+
+  <script>
+    const c = document.getElementById("myCanvas");
+    const ctx = c.getContext("2d");
+
+    // Square
+    ctx.strokeRect(40, 40, 80, 80);
+
+    // Circle
+    ctx.beginPath();
+    ctx.arc(250, 80, 50, 0, 2 * Math.PI);
+    ctx.stroke();
+
+    // Line
+    ctx.beginPath();
+    ctx.moveTo(50, 200);
+    ctx.lineTo(200, 200);
+    ctx.stroke();
+
+    // Polygon (Pentagon)
+    ctx.beginPath();
+    ctx.moveTo(350, 200);
+    ctx.lineTo(400, 150);
+    ctx.lineTo(450, 200);
+    ctx.lineTo(430, 250);
+    ctx.lineTo(370, 250);
+    ctx.closePath();
+    ctx.stroke();
+
+    // Arc (half circle)
+    ctx.beginPath();
+    ctx.arc(150, 300, 60, 0, Math.PI, false);
+    ctx.stroke();
+  </script>
+</body>
+</html>

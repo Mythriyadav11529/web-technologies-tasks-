@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Enrollment</title>
+    <style>
+        h1 {
+            background-color: cadetblue;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Course Enrollment</h1>
+    <form>
+        <label for="sname">STUDENT NAME:</label>
+        <input type="text" id="sname" name="sname" placeholder="Enter your name" required>
+        <br><br>
+
+        <label for="rollno">ROLL NUMBER:</label>
+        <input type="text" id="rollno" name="rollno" placeholder="Enter your roll number">
+        <br>
+        <br>
+
+        <label for="email">EMAIL ID:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email">
+        <br><br>
+
+        <b><legend>Select the course(s) of your choice:</legend></b>
+        <input type="checkbox" id="java" name="course" value="Java">
+        <label for="java">Java</label><br>
+
+        <input type="checkbox" id="datascience" name="course" value="Data Science">
+        <label for="datasci">Data Science</label><br>
+
+        <input type="checkbox" id="ai" name="course" value="Artificial Intelligence">
+        <label for="ai">AI</label><br>
+
+        <input type="checkbox" id="ml" name="course" value="Machine Learning">
+        <label for="ml">ML</label><br>
+
+        <input type="checkbox" id="dbms" name="course" value="Database Management">
+        <label for="dbms">Database Management</label><br>
+
+        <input type="checkbox" id="cyber" name="course" value="Cybersecurity">
+        <label for="cyber">Cybersecurity</label><br>
+
+        <input type="checkbox" id="cloud" name="course" value="Cloud Computing">
+        <label for="cloud">Cloud Computing</label><br>
+
+        <b>Mode of Learning:</b><br>
+        <input type="radio" id="online" name="mode" value="Online">
+        <label for="online">Online</label>
+
+        <input type="radio" id="offline" name="mode" value="Offline">
+        <label for="offline">Offline</label>
+        <br>
+        <br>
+         
+        <label> <input type="submit" name="submit"</label>
+    </form>
+</body>
+</html>
+
